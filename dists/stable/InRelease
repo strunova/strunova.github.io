@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 00:15:55 +0000
+Description: STRUNOVA, The Guitar Harmony Engine
+Label: STRUNOVA
+Origin: STRUNOVA
+Suite: stable
+MD5Sum:
+ da0976493a6b93ab9d9ee68e9d63bca5             1859 main/binary-amd64/Packages
+ 3fb30f090cc16c4c7c13f2c07410b87e             1076 main/binary-amd64/Packages.gz
+SHA1:
+ cffd3e97444efa25e88c34ccabc0a79421bb37be             1859 main/binary-amd64/Packages
+ a7976493f9e2e2781c7abb650f6ea996ad42c4f0             1076 main/binary-amd64/Packages.gz
+SHA256:
+ a9684fdea147b46ebad094571339135049ad23271156edf6616c2d9d7f788080             1859 main/binary-amd64/Packages
+ 93a9852a1b336a5823d437d8dbfdcbc7ad20e5ccaf595367d7fe59a8fc2ad8d2             1076 main/binary-amd64/Packages.gz
+SHA512:
+ ffcf6e340fcc1267b40651c9bbd8ec6b0213ac86f55949e089d28a6a0052e1fd18c3523114db79d21d2f4c72b989954207c2d0ccd31049d498eaea7e13243c51             1859 main/binary-amd64/Packages
+ c66037c1efa7b40e275db812c818b8002826db064d2c7a253707b1fb06e52a5dc3d7731a15a312147f742ebc8e60ca8ab3788d6cd45eb1f43248af5fe191786e             1076 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRF78RMGpuEYRciG7jkmob9kBy8fgUCaxySOwAKCRDkmob9kBy8
+fuS8AQCeoilqkxz65BClrqNmwxomm/ZboOov5eAlYdU44gHFGAD/d8a5RKddStv7
+EBXcC/OGp+gCZ1/Hnawk2NxKTb9l8Qg=
+=bdIg
+-----END PGP SIGNATURE-----
