@@ -1,17 +1,17 @@
 Package: strunova
 Architecture: amd64
-Version: 0.23.0
+Version: 0.23.1
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
 Installed-Size: 7716
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: download/STRUNOVA_0.23.0_amd64.deb
-Size: 3465806
-MD5sum: 16d10612f772896e0efe517a03606f66
-SHA1: 207f52108dc9b540b51d5b729f413a3f42da73e7
-SHA256: d940c904230040e4d90d5cd7f78c040ab01fae2f021b22c5a02c473fd77668b6
-SHA512: 703401a54b610c0dbae3729a63cd802aeb3c2318820ac9a2881980e7ea50037fb280305995cb91642397522fa98b52bfa8ea4bffba1aa0335e8336faa9b3aed0
+Filename: download/STRUNOVA_0.23.1_amd64.deb
+Size: 3465562
+MD5sum: ce1810c17a5b9085ef20e2a53680e36e
+SHA1: dd6cf68f05ec7a46d09957b81493c5825cd166d1
+SHA256: cfebd0480378fd6771fe9982d598c4836ce3dd10f2103ca7422626f048a836a8
+SHA512: b3f5fed2a758669355c55146a77de39ee8ec630b7b77c2ee64a3ec6eacdced7878eb7d10983b7c8bad320029d788827a278ef65a58bac82f8840f35393d3a57b
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
  STRUNOVA, The Guitar Harmony Engine, is a desktop application for finding, exploring and identifying guitar chords. This alpha version, in Romanian and English, receives its updates with the system's (it adds the STRUNOVA software source when it is installed), and has a design in the manner of iOS 26 and macOS Tahoe, with a sidebar and controls of glass and motion, guitars of six, seven and eight strings, settings and favorite chords kept on your computer, lessons about the guitar and its sound, the chord search with a table of chords by type and root, the theory of every chord (its formula, intervals and bass, and an explanation of its type), every position of a chord on the whole neck, filters for the voicings of a chord, chord identification on a fretboard, chord progressions to see and hear in time, chord diagrams, synthesized sound for every voicing and a library of 359 chords (major, minor, power chords, suspended, sixth, add9, seventh, ninth, eleventh, thirteenth, altered, diminished, augmented and slash chords) with 635 voicings, among them power chords on the low strings of seven- and eight-string guitars, all checked by the music engine; the 56 major and minor voicings are also verified by playing.
