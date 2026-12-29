@@ -1,0 +1,29 @@
+# This repository is public. Review new file types before publishing them.
+# Ignore everything except website assets and the Debian distribution.
+*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/LICENSE
+!/*.html
+!/styles.css
+!/script.js
+!/favicon.png
+!/fonts/
+!/fonts/*.woff2
+!/fonts/LICENSE-*.txt
+!/images/
+!/images/*.png
+
+!/download/
+!/download/STRUNOVA_*_amd64.deb
+!/strunova-archive-keyring.gpg
+!/dists/
+!/dists/stable/
+!/dists/stable/InRelease
+!/dists/stable/Release
+!/dists/stable/Release.gpg
+!/dists/stable/main/
+!/dists/stable/main/binary-amd64/
+!/dists/stable/main/binary-amd64/Packages
+!/dists/stable/main/binary-amd64/Packages.gz

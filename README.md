@@ -1,13 +1,34 @@
-# STRUNOVA website
+# STRUNOVA · The Guitar Harmony Engine
 
-Source of the official STRUNOVA website: https://strunova.github.io
+Find a guitar chord, see how to play it and hear it in a progression. STRUNOVA is an offline desktop app for guitarists, available in English and Romanian.
 
-STRUNOVA, The Guitar Harmony Engine, is a desktop application for finding, exploring and identifying guitar chords.
+**Alpha for Debian 13 (64-bit x86)** · [Download and install](https://strunova.github.io/#download) · [Release notes](https://strunova.github.io/releases.html) · [Roadmap](https://strunova.github.io/roadmap.html)
 
-The site is plain HTML and CSS, with one small script (`script.js`) for sections that rise into view and copy buttons; it works without it. It is published by GitHub Pages from the `main` branch. It follows the theme of the desktop app: the same colors and the same fonts, bundled in `fonts/` with their licenses. The screenshots in `images/` are taken from the app.
+[![STRUNOVA chord library showing C major, its notes and a fingering diagram](images/chords.png)](https://strunova.github.io/)
 
-The site is also the STRUNOVA software source, an APT repository: `dists/stable` holds the index of the package in `download/`, signed with the STRUNOVA key, and `strunova-archive-keyring.gpg` is that key's public part, the one the package installs. The app's `npm run release:apt` writes them; the package adds the source to the system when it is installed.
+## Explore the app
 
-When `styles.css` changes, increase the `?v=` number in the stylesheet link of `index.html` and `terms.html`. Browsers keep a copy of the stylesheet for up to ten minutes; the new number makes them download the new file together with the page.
+- Search by name or place notes on the fretboard to identify a chord.
+- Switch between fingerings and see the notes, intervals and bass of each chord.
+- Hear a position strummed or one string at a time. Practice progressions at your own tempo.
+- Explore standard tuning on six, seven or eight strings.
+- Study the guitar and its sound in a lesson with illustrations, audio examples and a quiz.
 
-Copyright © 2026 themasterofbuttons. All rights reserved. See [`LICENSE`](LICENSE).
+The alpha is free for personal, non-commercial use under the [Terms of Use](https://strunova.github.io/terms.html). Most positions have been checked from diagrams and still need testing on a guitar. The app works without an account.
+
+## Downloads and updates
+
+Use the [official download page](https://strunova.github.io/#download) for the current package, its SHA-256 checksum and installation instructions. Installing the package adds the STRUNOVA software source so that future updates arrive through Debian’s normal update tools.
+
+## About this repository
+
+This public repository hosts the website and the files Debian uses to install and update STRUNOVA. The desktop application's source code is private.
+
+| Location | Contents |
+| --- | --- |
+| [Website](https://strunova.github.io/) | Static HTML, CSS, JavaScript, local fonts and screenshots published from the `main` branch |
+| [`download/`](download/) | Compiled Debian package with the release chord library |
+| [`dists/stable/`](dists/stable/) | Package indexes and signed release metadata for APT |
+| [Public key](strunova-archive-keyring.gpg) | Verification key installed with the package |
+
+Copyright © 2026 themasterofbuttons. All rights reserved. See the [website notice](LICENSE) and [font licenses](fonts/).

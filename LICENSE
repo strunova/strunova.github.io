@@ -1,19 +1,34 @@
-STRUNOVA website
+STRUNOVA website and downloads
 Copyright (c) 2026 themasterofbuttons. All rights reserved.
 
-This repository contains the source of the STRUNOVA website
-(https://strunova.github.io). It is published for viewing purposes only.
-No license is granted.
+Website
 
-You may not use, copy, modify, merge, publish, distribute, sublicense, or sell
-any part of this repository, including its text, design, and graphics, without
-prior written permission from the copyright holder.
+This notice covers the original STRUNOVA website code, text, design,
+screenshots and graphics. The website is published for viewing.
+GitHub users may view and fork this public repository as provided by
+the GitHub Terms of Service.
 
-The font files in the fonts/ folder (Space Grotesk, DM Sans and Space Mono)
-are not covered by this notice: they are licensed under the SIL Open Font
-License, Version 1.1, whose text is in the license files next to them.
+Except as permitted by applicable law or an applicable agreement, you
+must obtain the copyright holder's prior written permission to use,
+copy, modify, merge, publish, distribute, sublicense or sell these
+materials, in whole or in part.
 
-Under the GitHub Terms of Service, GitHub users may view and fork this
-repository on GitHub. This does not grant any other rights.
+Desktop application
 
-THE CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+The official STRUNOVA alpha package is available for personal,
+non-commercial use under the Terms of Use provided with the package
+and published at https://strunova.github.io/terms.html.
+The application source code remains private. This notice grants no
+license to that source code.
+
+Third-party materials
+
+Space Grotesk, DM Sans and Space Mono are distributed under the SIL
+Open Font License, Version 1.1. See the license files in fonts/.
+Other third-party materials retain their own licenses. The Debian
+package includes THIRD-PARTY-NOTICES.txt.
+
+Warranty
+
+To the extent permitted by applicable law, the website materials are
+provided "as is", without warranty of any kind.
