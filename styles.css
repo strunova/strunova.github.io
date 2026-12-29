@@ -215,7 +215,9 @@ pre {
   text-decoration: none;
 }
 
-.brand svg {
+.brand img {
+  border-radius: 0.65rem;
+  box-shadow: 0 0 0 1px var(--border);
   width: 2.25rem;
   height: 2.25rem;
   filter: drop-shadow(0 6px 14px rgb(0 0 0 / 45%));
@@ -666,8 +668,9 @@ section {
   color: #cfc6b9;
 }
 
-/* Long paths and commands may break anywhere rather than leave the panel. */
-.panel p code {
+/* Keep long paths within the available width on small screens. */
+.panel p code,
+.legal code {
   overflow-wrap: anywhere;
 }
 

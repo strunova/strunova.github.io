@@ -1,18 +1,19 @@
 Package: strunova
 Architecture: amd64
-Version: 0.25.2
+Version: 0.26.0
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7499
+Installed-Size: 7603
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: download/STRUNOVA_0.25.2_amd64.deb
-Size: 3406440
-MD5sum: 62af68ea233562a1be46a84b0649da11
-SHA1: b29e411190d24f67dc8a33ae9967c9d19a7f812e
-SHA256: 90bcb1a694552d717c131d978085f35bb08e84c4d8029e3a437304cf4aa19ef9
-SHA512: 8a1a95b5a081f1465fd117851b2795f21c109b34f5223f76f8f833cf8520e996de68b5bc55f4065d1093040c030a18ad282de64f54b224a3987fdd5db5ba3264
+Recommends: pipewire-bin
+Filename: download/STRUNOVA_0.26.0_amd64.deb
+Size: 3489060
+MD5sum: f2a736ab9dcfbf804fa140dc8b4840df
+SHA1: 4b1b786ecf83fe4c353d167d86b99abb14a0b419
+SHA256: 3a27e3301adc84d16af77d642354b401e76f7fd083129546ab567206fee96c48
+SHA512: 7ce0f5a83b16e8188ba46b8d5facd42b3b52b02e8bd74ff407f6c67a0ff344aade1a7927fae067abfb2e413fa4100be220878831305ac3e504b8fd3e48b24e09
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA is an offline desktop library for exploring guitar chords. The Chords section opens directly on the selected diagram. Browse and play the full group in book order. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
+ STRUNOVA is an offline desktop library for exploring guitar chords. Tune six strings in standard tuning using the local microphone through PipeWire or listen to individual reference notes. Browse and play the full group in book order. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
 
