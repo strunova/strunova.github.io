@@ -1,18 +1,18 @@
 Package: strunova
 Architecture: amd64
-Version: 0.25.1
+Version: 0.25.2
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7502
+Installed-Size: 7499
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: download/STRUNOVA_0.25.1_amd64.deb
-Size: 3409362
-MD5sum: ad449fe04a7d60eb028758843ea4dfba
-SHA1: a9dc377c0e8d13eedfee0c39565ef5226097ca10
-SHA256: 7e0a9e517a862876cd3105dbf9e7b5bf04fbc572d41bb37181a4dceb895de02a
-SHA512: 3847286e7bc82de3cded5d1f9b445575d0a3becee3f852d2298a55347c0e622b951569d5468eec144a9f11241c90a565ea6e62fcbc5e5572b54b291f7b4da53b
+Filename: download/STRUNOVA_0.25.2_amd64.deb
+Size: 3406440
+MD5sum: 62af68ea233562a1be46a84b0649da11
+SHA1: b29e411190d24f67dc8a33ae9967c9d19a7f812e
+SHA256: 90bcb1a694552d717c131d978085f35bb08e84c4d8029e3a437304cf4aa19ef9
+SHA512: 8a1a95b5a081f1465fd117851b2795f21c109b34f5223f76f8f833cf8520e996de68b5bc55f4065d1093040c030a18ad282de64f54b224a3987fdd5db5ba3264
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA is an offline desktop library for exploring guitar chords. In the A chapter, diagram numbers, arrows and playback follow the order of the selected group. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and intervals, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
+ STRUNOVA is an offline desktop library for exploring guitar chords. The Chords section opens directly on the selected diagram. Browse and play the full group in book order. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
 
