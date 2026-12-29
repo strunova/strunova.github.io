@@ -4,21 +4,28 @@ Find a guitar chord, see how to play it and hear it in a progression. STRUNOVA i
 
 **Alpha for Debian 13 (64-bit x86)** · [Download and install](https://strunova.github.io/#download) · [Release notes](https://strunova.github.io/releases.html) · [Roadmap](https://strunova.github.io/roadmap.html)
 
-[![STRUNOVA chord library showing C major, its notes and a fingering diagram](images/chords.png)](https://strunova.github.io/)
+[![STRUNOVA showing A major, first-position diagrams and the selected voicing](images/chords.png)](https://strunova.github.io/)
 
 ## Explore the app
 
-- Search by name or place notes on the fretboard to identify a chord.
-- Switch between fingerings and see the notes, intervals and bass of each chord.
+- Choose A, browse 21 chord families or search by name. Identify chords from notes on the fretboard.
+- Explore 183 diagrams covering 166 distinct voicings. Compare their notes, intervals and bass.
 - Hear a position strummed or one string at a time. Practice progressions at your own tempo.
 - Explore standard tuning on six, seven or eight strings.
 - Study the guitar and its sound in a lesson with illustrations, audio examples and a quiz.
 
-The alpha is free for personal, non-commercial use under the [Terms of Use](https://strunova.github.io/terms.html). Most positions have been checked from diagrams and still need testing on a guitar. The app works without an account.
+The alpha is free for personal, non-commercial use under the [Terms of Use](https://strunova.github.io/terms.html). The current A chapter is based on diagrams and still needs testing on a guitar. The app works without an account.
 
 ## Downloads and updates
 
 Use the [official download page](https://strunova.github.io/#download) for the current package, its SHA-256 checksum and installation instructions. Installing the package adds the STRUNOVA software source so that future updates arrive through Debian’s normal update tools.
+
+For an existing installation, refresh the package lists and upgrade STRUNOVA with these commands.
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade strunova
+```
 
 ## About this repository
 

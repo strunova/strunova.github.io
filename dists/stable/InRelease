@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 15 Dec 2026 14:02:10 +0000
+Date: Tue, 29 Dec 2026 16:30:45 +0000
 Description: STRUNOVA, The Guitar Harmony Engine
 Label: STRUNOVA
 Origin: STRUNOVA
 Suite: stable
 MD5Sum:
- 3268a9afbb640e164a875095aee4e3eb             1499 Release
- fe004839795f8282d2d099cddb46716f             1859 main/binary-amd64/Packages
- 6259346b12787938cb6121854b4cdfd4             1075 main/binary-amd64/Packages.gz
+ 09dd49859ca9ebe9f13b2005f62f1c6d             1499 Release
+ 35b5ec9ae5efe6482602682717fd2570             1190 main/binary-amd64/Packages
+ c468f80ecfa0f433646db7a26226fbaa              785 main/binary-amd64/Packages.gz
 SHA1:
- 4c54d3c084a0a4009f1de6b2724d8a568fd162df             1499 Release
- 002f7b8517724195031f980ea875f45c4a99bc40             1859 main/binary-amd64/Packages
- 0199368708781b3e71a89bb2e05a0e6dd107f535             1075 main/binary-amd64/Packages.gz
+ 9004a389b463f12f1d969a033e745e8999698d74             1499 Release
+ 24a159eb098930b5578d3ca5fe8d9aa8473a87d4             1190 main/binary-amd64/Packages
+ ef970880848bbb9806ff4ddcc5097931253a88a1              785 main/binary-amd64/Packages.gz
 SHA256:
- b5d32b12f1db34a322e47ed4674f013dc26cc95339b15dd2e612756603ec6e4b             1499 Release
- bd7f8b526e8ae4008a988db86cbde718a32ff9a70439e75b40f5b2732a876a67             1859 main/binary-amd64/Packages
- 30319e6abbdd60f8ba64c51e6429095c957ebc061a298fd12cfc10d03f6f997b             1075 main/binary-amd64/Packages.gz
+ fc0c8d332d8a695ee3a3db233a1af9f3d309d153ece92cc9bb72c0ad11780a99             1499 Release
+ 7363bafa76068bf3dccbded218a082342d17cc8d8ce1b9c1284035d1cd27fde6             1190 main/binary-amd64/Packages
+ dd00b8d920a576b9d0a1fa0c30bb0180cc5b9343d2950c6f21ba7fe6634d7df2              785 main/binary-amd64/Packages.gz
 SHA512:
- b3f330667de1784e766f6d477193cdfa31ecf1bf9aa2d58f9a71f0dadcf17a3e80044371251df68b5d9557a2ac47461626ad671836540e04a4354223345dc857             1499 Release
- fe6ca2d5d370ce7e7bdc9230c5b8468022a9a255f708a55d4eeeaefcb2b3360aea169e0545c32b0c3d2f12a7501d5c27dc35bbb56a64174f99e719e0a841af9e             1859 main/binary-amd64/Packages
- 80a53f3fc8c27d2da45cb9b5fe00061e47ab1e858aceece6784a31883a9b6936023c9cffe393bc0643fb016deeef1d7306b357d1d649f34289e36e0056b3d952             1075 main/binary-amd64/Packages.gz
+ 8a182598e4b75509904546330833c50f0b2b1dead2a20e181598b38f1ab67093edb86cff59524cc2c7b10d37c08d90d2355dc2e1d4f56e957609f098e39fdaf4             1499 Release
+ 97686ed9bcbc8dbf131afc866c321b53a583bff44c86ad81492a9302fcdd65fbb7d773c6fdc9ec85cf475faff86ce4203f9790eaa329635cdf939b3040564931             1190 main/binary-amd64/Packages
+ c2099d3c74e743184d75f4d8c35182b7a81cc9e2e09848d06a06d0a7c6af4d260972ce9bc557be3b2340c2c008e85d478c03233362e3de923e3826c0be40d5ba              785 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRF78RMGpuEYRciG7jkmob9kBy8fgUCayFIYgAKCRDkmob9kBy8
-fsv3AQD6HYQexwPZXkpV4AJ9qd4cGMyhFUB8n0T0gYWHBr5w/AD/Q2n+piqL/a6G
-liQVAgxNtvtc/+a77Yp3CrfRL/0uUwE=
-=QS9m
+iHUEARYKAB0WIQRF78RMGpuEYRciG7jkmob9kBy8fgUCazPgNgAKCRDkmob9kBy8
+foNkAQDGrnxgfH/9iKI8bF3lFu7zFNvqTbKbPsV+bZXXqEPFwgD/TbgH30UDZkB7
+hQesW1/TzhLhx2MwKbOuhzBJYBBR3g4=
+=YJCD
 -----END PGP SIGNATURE-----

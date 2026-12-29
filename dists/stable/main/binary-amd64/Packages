@@ -1,18 +1,18 @@
 Package: strunova
 Architecture: amd64
-Version: 0.24.0
+Version: 0.25.0
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7717
+Installed-Size: 7501
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: download/STRUNOVA_0.24.0_amd64.deb
-Size: 3467154
-MD5sum: cc42a3264b4aa0d1439a1437a6c23cb6
-SHA1: 0cf0aefb23e20b3965a1110fd9609a3e296a0511
-SHA256: b8cc36afe877b04595247cc52eae19e0bd300f13f9339ee98545cb6b6dfe272d
-SHA512: 00ccffb72aad7dab75dbd8f2db7678f47dc4151d1a9af7d0fe8c0ed19564401bbfd4199311652903c18625d1f1a85cc1c6e2cf23229d6b2cd67423127ed98e7a
+Filename: download/STRUNOVA_0.25.0_amd64.deb
+Size: 3408540
+MD5sum: e801bb9567ee0520a26e4d72c00a022d
+SHA1: 7c7af7108e2079c851661ec0d2f40d1c42014bd2
+SHA256: 24104a3d90ec7cca84a4f4e0f8d7654ce31b784fc9dcf1211264946dd90e9d66
+SHA512: 7e1eabc84d928bf32adc6f48b94f95564865e5039dae8f94ff48a6fb8743aa83ea43a518b166bcc5d10d15fc202c52613210dd80591cf22d1f183dbfd178f9ec
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA, The Guitar Harmony Engine, is a desktop application for finding, exploring and identifying guitar chords. This alpha version, in Romanian and English, receives its updates with the system's (it adds the STRUNOVA software source when it is installed), and has a design in the manner of iOS 26 and macOS Tahoe, with a sidebar and controls of glass and motion, guitars of six, seven and eight strings, settings and favorite chords kept on your computer, lessons about the guitar and its sound, the chord search with a table of chords by type and root, the theory of every chord (its formula, intervals and bass, and an explanation of its type), every position of a chord on the whole neck, filters for the voicings of a chord, chord identification on a fretboard, chord progressions to see and hear in time, chord diagrams, synthesized sound for every voicing and a library of 359 chords (major, minor, power chords, suspended, sixth, add9, seventh, ninth, eleventh, thirteenth, altered, diminished, augmented and slash chords) with 635 voicings, among them power chords on the low strings of seven- and eight-string guitars, all checked by the music engine; the 56 major and minor voicings are also verified by playing.
+ STRUNOVA is an offline desktop library for exploring guitar chords. This alpha replaces the previous catalog with a chapter dedicated to A. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and intervals, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
 
