@@ -1,18 +1,18 @@
 Package: strunova
 Architecture: amd64
-Version: 0.25.0
+Version: 0.25.1
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7501
+Installed-Size: 7502
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: download/STRUNOVA_0.25.0_amd64.deb
-Size: 3408540
-MD5sum: e801bb9567ee0520a26e4d72c00a022d
-SHA1: 7c7af7108e2079c851661ec0d2f40d1c42014bd2
-SHA256: 24104a3d90ec7cca84a4f4e0f8d7654ce31b784fc9dcf1211264946dd90e9d66
-SHA512: 7e1eabc84d928bf32adc6f48b94f95564865e5039dae8f94ff48a6fb8743aa83ea43a518b166bcc5d10d15fc202c52613210dd80591cf22d1f183dbfd178f9ec
+Filename: download/STRUNOVA_0.25.1_amd64.deb
+Size: 3409362
+MD5sum: ad449fe04a7d60eb028758843ea4dfba
+SHA1: a9dc377c0e8d13eedfee0c39565ef5226097ca10
+SHA256: 7e0a9e517a862876cd3105dbf9e7b5bf04fbc572d41bb37181a4dceb895de02a
+SHA512: 3847286e7bc82de3cded5d1f9b445575d0a3becee3f852d2298a55347c0e622b951569d5468eec144a9f11241c90a565ea6e62fcbc5e5572b54b291f7b4da53b
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA is an offline desktop library for exploring guitar chords. This alpha replaces the previous catalog with a chapter dedicated to A. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and intervals, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
+ STRUNOVA is an offline desktop library for exploring guitar chords. In the A chapter, diagram numbers, arrows and playback follow the order of the selected group. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and intervals, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Installing this package adds the signed STRUNOVA software source for system updates.
 
