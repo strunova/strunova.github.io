@@ -1,6 +1,6 @@
 # STRUNOVA · The Guitar Harmony Engine
 
-Find a guitar chord, see how to play it and hear it in a progression. STRUNOVA is an offline desktop app for guitarists, available in English and Romanian.
+Find a guitar chord, see how to play it and hear it in a progression. STRUNOVA is an offline desktop app for guitarists, available in English, Romanian, German and Simplified Chinese.
 
 **Alpha for Debian 13 (64-bit x86)** · [Download and install](https://strunova.github.io/#download) · [Release notes](https://strunova.github.io/releases.html) · [Roadmap](https://strunova.github.io/roadmap.html)
 

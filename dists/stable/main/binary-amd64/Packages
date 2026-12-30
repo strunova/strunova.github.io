@@ -1,19 +1,19 @@
 Package: strunova
 Architecture: amd64
-Version: 0.31.1
+Version: 0.32.0
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7846
+Installed-Size: 8197
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: pipewire-bin
-Filename: download/STRUNOVA_0.31.1_amd64.deb
-Size: 3580416
-MD5sum: ae02ab7251c43d3384f28527c2a0a1fb
-SHA1: 6d8be1ac5206514d3046c8b0a8af3409ba26772d
-SHA256: a4bc0ec62aac8e8e573368e362735fda3c047a4bb458decda9648fb557be313f
-SHA512: 0510a86253b470496529674e11bb55bdecbfe09cf94bd40f62fbfa0cfae07b7579f83e37999c91d07b38130e1924a1eb8093a216843c5bf6e2cefe7d189a5c30
+Filename: download/STRUNOVA_0.32.0_amd64.deb
+Size: 3919802
+MD5sum: 85ac01db3d0dd26e67cbf2a5d5378ebc
+SHA1: 1211b1e61f9ebfc31ed98af49782692e95dcf14a
+SHA256: 81c98ea83b20190cdb660c7edc86eb5c4b5d718f0969eca86627dec0108c5c81
+SHA512: 0f2e3648a787c6f9ed4d55cffc12ef39d8f00a01de9f74a81c3efb6106c52d74a959d136b4b536b4a66a43cc17691d0acc54b5fa811a40e6bbf832b0ccef24b6
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA is an offline desktop library for exploring guitar chords. All ten alternative interfaces share a full-width bottom navigation bar. Classic keeps its left sidebar. Tune six strings in standard tuning using the local microphone through PipeWire or listen to individual reference notes. Browse diagrams and play them in book order with the controls beside the gallery. Follow each string as it sounds or use the system setting to reduce motion. Choose A, A#/Bb, B or C and explore 21 chord families per chapter. The 749 diagrams cover 671 distinct fret patterns, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Look for the guitar pick on a rounded tile in the application menu. Installing this package adds the signed STRUNOVA software source for system updates.
+ STRUNOVA is an offline desktop library for exploring guitar chords. All ten alternative interfaces share a full-width bottom navigation bar. Classic keeps its left sidebar. Tune six strings in standard tuning using the local microphone through PipeWire or listen to individual reference notes. Browse diagrams and play them in book order with the controls beside the gallery. Follow each string as it sounds or use the system setting to reduce motion. Choose A, A#/Bb, B or C and explore 21 chord families per chapter. The 749 diagrams cover 671 distinct fret patterns, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. Choose Romanian, English, German or Simplified Chinese in Settings. The interface, catalog and ten-chapter lesson work offline in each language. Look for the guitar pick on a rounded tile in the application menu. Installing this package adds the signed STRUNOVA software source for system updates.
 
