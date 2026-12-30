@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 30 Dec 2026 16:07:31 +0000
+Date: Wed, 30 Dec 2026 17:37:15 +0000
 Description: STRUNOVA, The Guitar Harmony Engine
 Label: STRUNOVA
 Origin: STRUNOVA
 Suite: stable
 MD5Sum:
- c753e5685e4fc6a7daf02f8a515e7e05             1499 Release
- 80d548e1bf73640a23bb7f27696e427c             1516 main/binary-amd64/Packages
- 85a018182c4a7028c67ebff278d4fa01              970 main/binary-amd64/Packages.gz
+ 1b8aab4b262230e02f5361a55ba7a9ca             1499 Release
+ 0ec75c836f962f28f0265af6471b8124             1594 main/binary-amd64/Packages
+ d579ea63df671a0d5360d9f7f34726d2             1005 main/binary-amd64/Packages.gz
 SHA1:
- 4de55451b79ac928f88862ad4df27ee813d9efc1             1499 Release
- 4f26594d72d9c941a0b47ae47278d2dd2aa9ddc4             1516 main/binary-amd64/Packages
- fb8608e3aa818b6727e2d5474873e550f1d75ca6              970 main/binary-amd64/Packages.gz
+ 8c5da98200cc472fa61d17ac82a75c4d56096904             1499 Release
+ c0d85d9dc74050a14db1cce67850d5ad3a5226e7             1594 main/binary-amd64/Packages
+ 6f66b35fcace0c7c1943ce27c5513e9097566adc             1005 main/binary-amd64/Packages.gz
 SHA256:
- f3e132482fc9444b6c829b39d7aabdcfc4cc3487edc83e5675d9ef216b298bca             1499 Release
- e6e6cae381fc68e2bde849aadcb87d25502ef8efc867a24bcfd53c0641937c0a             1516 main/binary-amd64/Packages
- 197e54e776407f435831792ed601f39de8e0001dd3637cf38185bfffbc70915c              970 main/binary-amd64/Packages.gz
+ 8f7284d39f8ed0c14ab172ff415153888bf22f408609441b9a83b396c03a47c5             1499 Release
+ 93f040884e4a7f5cab94c983803587c32f1fad9cb3cb2ec458c05a283291f255             1594 main/binary-amd64/Packages
+ c8a54dec2b230db7c5575979f08632db71800229275a2d8822665acfd26f5767             1005 main/binary-amd64/Packages.gz
 SHA512:
- 77838589e76428ec87260c89fd8b6226f4243bf1285dd3f579abbb2e64f9182dcd8b725729e2bc7f17f70e7d843672f0912dd20ad0a91c426426bc6b4314e0be             1499 Release
- d1ab1dedfe6330435c02a91c88c98a08018ea2a5abcc2e2025c20c35ae447bd2c64bde2d502ae802d562955383c54482997db4e137b78c3fd21b0c5669d68cc7             1516 main/binary-amd64/Packages
- 8df6a6bece381c1ec8e61dc5c5b8f4d91f39e4d21041fe22d149a0916c636f765d0ea247f6a8699e90bdde7fab0201e5a6ab4326198699ee17f3fd3c375fcc12              970 main/binary-amd64/Packages.gz
+ b151bed66542425630ce9db80409a4962fa6800ee5db1ef68d90fe4dcccec785afde94c1d0177e88cfa5838615f6c0c2f1bfb5f3983ad03520786ba096e6966b             1499 Release
+ 58e9feb2c7b009ca1dc002ce6d026d2bb0d78d4aad7b46e1647dd0ce2f319cf145c0404cd0bcba4b3dcfa7452041477e973c3ebdb875cee587536c9f06826254             1594 main/binary-amd64/Packages
+ 796cff637376016eb4e599aa186c7f2d725b0e6ead294cfb7a33e70a2bc34201da501c0e1ec01f840d070ceaf592a805109a9497ff4723989862ea9a2e57afe7             1005 main/binary-amd64/Packages.gz
