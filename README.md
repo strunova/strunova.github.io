@@ -4,17 +4,17 @@ Find a guitar chord, see how to play it and hear it in a progression. STRUNOVA i
 
 **Alpha for Debian 13 (64-bit x86)** · [Download and install](https://strunova.github.io/#download) · [Release notes](https://strunova.github.io/releases.html) · [Roadmap](https://strunova.github.io/roadmap.html)
 
-[![STRUNOVA showing B-flat major, first-position diagrams and the selected voicing](images/chords.png)](https://strunova.github.io/)
+[![STRUNOVA showing B major, first-position diagrams and the selected voicing](images/chords.png)](https://strunova.github.io/)
 
 ## Explore the app
 
-- Choose A or A#/Bb and browse 21 chord families per chapter. Search by either spelling of A#/Bb. Identify chords from notes on the fretboard.
-- Explore 372 diagrams covering 337 distinct voicings. Compare their notes, intervals and bass.
+- Choose A, A#/Bb or B and browse 21 chord families per chapter. Search by either spelling of A#/Bb. Identify chords from notes on the fretboard.
+- Explore 560 diagrams covering 502 distinct voicings. Compare their notes, intervals and bass.
 - Hear a position strummed or one string at a time. Practice progressions at your own tempo.
 - Tune a six-string guitar by microphone or by ear. Explore chords on six, seven or eight strings.
 - Study the guitar and its sound in a lesson with illustrations, audio examples and a quiz.
 
-The alpha is free for personal, non-commercial use under the [Terms of Use](https://strunova.github.io/terms.html). Both chapters are based on diagrams and still need testing on a guitar. The app works without an account.
+The alpha is free for personal, non-commercial use under the [Terms of Use](https://strunova.github.io/terms.html). All three chapters are based on diagrams and still need testing on a guitar. The app works without an account.
 
 ## Downloads and updates
 
