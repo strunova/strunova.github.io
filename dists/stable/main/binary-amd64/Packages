@@ -1,19 +1,19 @@
 Package: strunova
 Architecture: amd64
-Version: 0.26.1
+Version: 0.27.0
 Priority: optional
 Section: sound
 Maintainer: themasterofbuttons
-Installed-Size: 7607
+Installed-Size: 7695
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Recommends: pipewire-bin
-Filename: download/STRUNOVA_0.26.1_amd64.deb
-Size: 3493606
-MD5sum: 359c0cbe6ba171c99471505ce44df4d7
-SHA1: 94566619b4a72592cda3ae4fcf6238f588f691d4
-SHA256: 47067b471431fd66a20ed63a9bfb6a81e12427b64a23de40fc1ee456043bc0a2
-SHA512: d0ca0b87ddf8e21ed77faad685745250faba8746c2745663999d320cd05e6e5359449653e920e0ee1ed211dde398a6f7dce62f77e75d67301dee3d52fa858bde
+Filename: download/STRUNOVA_0.27.0_amd64.deb
+Size: 3524674
+MD5sum: fa741821d42430c4b182c7b10a04e6f6
+SHA1: 153372a9b13728555034e10e96de7715fe3a07bc
+SHA256: 02d26bb4eac995b857e1d1625b6c1cbdd114496656783405e0f18f55d7b693d6
+SHA512: fd4564cc6f138df110ff1bad51b735507af7f841f4e216e560e93869e09e271ef308d403ce0e0170b419abb55ef47156f5055eb8ad9969a669918a78f614d939
 Homepage: https://strunova.github.io
 Description: Find, explore and identify guitar chords
- STRUNOVA is an offline desktop library for exploring guitar chords. Tune six strings in standard tuning using the local microphone through PipeWire or listen to individual reference notes. Browse and play the full group in book order. Choose one of 21 chord families and explore 183 diagrams covering 166 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Look for the guitar pick on a rounded tile in the application menu. Installing this package adds the signed STRUNOVA software source for system updates.
+ STRUNOVA is an offline desktop library for exploring guitar chords. Tune six strings in standard tuning using the local microphone through PipeWire or listen to individual reference notes. Browse and play the full group in book order. Choose A or A#/Bb and explore 21 chord families per chapter. The 372 diagrams cover 337 distinct positions, including inversions, CAGED shapes, shell voicings, Drop 2 and Drop 3 groups. Select a diagram to see its notes and degrees, hear the strings together or as an arpeggio, and save it as a favorite. The interface supports English and Romanian. Look for the guitar pick on a rounded tile in the application menu. Installing this package adds the signed STRUNOVA software source for system updates.
 
